@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Gazetteer</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicons/favicon-16x16.png">
+    <link rel="manifest" href="/favicons/site.webmanifest">  <meta charset="utf-8" />
+
+    <link rel="stylesheet" href="leaflet/leaflet-2.0.0-alpha.1/dist/leaflet.css" />
+
+    <link rel="stylesheet" href="map.css"/>
+  </head>
+  <body>
+
+    <fieldset><legend>Region Selection</legend>
+      <select id="region-selection">
+      </select>
+    </fieldset>
+    <fieldset><legend>Visited Status</legend>
+      <input type="checkbox" id="visited-filter" checked><label for="visited">Show visited</label>
+      <input type="checkbox" id="unvisited-filter" checked><label for="unvisited">Show unvisited</label>
+    </fieldset>
+    <fieldset><legend>Elements</legend>
+      <input type="checkbox" id="show-regions" checked><label for="pois">Regions</label>
+      <input type="checkbox" id="show-pois" checked><label for="pois">POIs</label>
+      <input type="checkbox" id="show-routes" checked><label for="pois">Routes</label>
+      <input type="checkbox" id="show-photos" checked><label for="photos">Photos</label>
+    </fieldset>
+
+    <div id="map"></div>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "leaflet": "./leaflet/leaflet-2.0.0-alpha.1/dist/leaflet-src.js",
+          "leaflet-gpx": "./leaflet-gpx/gpx.js"
+        }
+      }
+    </script>
+    <script src="papaparse.min.js"></script>
+
+  </body>
+  <script type="module" src="map.js"></script>
+</html>
